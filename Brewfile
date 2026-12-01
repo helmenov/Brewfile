@@ -100,7 +100,6 @@ brew jj
 brew jpeg
 brew jpeg-turbo
 brew jpeg-xl
-brew jq
 brew json-c
 brew json-glib
 brew krb5
@@ -326,7 +325,6 @@ brew texinfo
 brew tig
 brew tokyo-cabinet
 brew tree
-brew unbound
 brew urlview
 brew utf8proc
 brew uvwasi
